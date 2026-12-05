@@ -10,10 +10,10 @@ spec:
     ingressClassName: traefik
     tls:
         - hosts:
-            - advent.rancher.beekama.de
+            - advent.beekama.de
           secretName: advent-tls
     rules:
-        - host: advent.rancher.beekama.de
+        - host: advent.beekama.de
           http:
             paths:
                 - path: /
